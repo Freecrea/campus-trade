@@ -10,3 +10,7 @@ application-local.yml
 application-local.yaml
 application-local.properties
 .env
+
+# 压测原始结果（含运行时生成的脚本，可能内嵌 token，不提交；只提交 stress/ 下的模板 .jmx）
+stress/results/
+
